@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO: ganti sesuai toko ===== -->
+  <title>Faranyta Indonesia | Modest Fashion, Timeless Elegance</title>
+  <meta name="description" content="Belanja gamis, hijab, abaya, dan tunik muslimah warna pastel yang adem dan nyaman dipakai. Bahan premium, harga jelas, pesan langsung lewat website.">
+  <meta property="og:title" content="Faranyta Indonesia | Modest Fashion, Timeless Elegance">
+  <meta property="og:description" content="Gamis, hijab, dan abaya pastel yang nyaman dipakai seharian.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="logo-mark.jpg">
+
+  <!-- Data terstruktur untuk Google (ganti alamat, telepon, kisaran harga) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Faranyta Indonesia",
+    "description": "Toko busana muslimah modest fashion",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Kaliurang Km 7 No. 12",
+      "addressLocality": "Sleman",
+      "addressRegion": "DI Yogyakarta",
+      "addressCountry": "ID"
+    },
+    "telephone": "+6281234567890",
+    "priceRange": "Rp89.000 - Rp389.000",
+    "image": "logo-full.jpg"
+  }
+  </script>
+
+  <!-- Huruf Google Fonts (Marcellus untuk judul, Jost untuk teks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Warna dan huruf ada di css/theme-sage.css, struktur di css/style.css -->
+  <link rel="stylesheet" href="theme-sage.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="#beranda">
+        <img class="mark" src="logo-mark.jpg" alt="Logo Faranyta Indonesia" width="44" height="44">
+        Faranyta Indonesia
+      </a>
+      <nav id="nav">
+        <a href="#beranda" data-r="beranda">Beranda</a>
+        <a href="#produk" data-r="produk">Produk</a>
+        <a href="#tentang" data-r="tentang">Tentang kami</a>
+        <a href="#artikel" data-r="artikel">Artikel</a>
+        <a href="#kontak" data-r="kontak">Kontak</a>
+      </nav>
+      <a class="btn" href="#keranjang">Keranjang <b class="badge" id="jumlah-keranjang">0</b></a>
+    </div>
+  </header>
+
+  <!-- Isi halaman dibuat oleh js/script.js -->
+  <main id="app" class="wrap"></main>
+
+  <!-- Footer dibuat oleh js/script.js dari data di js/data.js -->
+  <footer id="footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+/* =====================================================================
+   TEMA 2 - SAGE (hijau sage, biru kabut, pasir, aksen emas)
+   Cara pakai: di index.html ganti theme-blush.css menjadi theme-sage.css
+   ===================================================================== */
+:root {
+  /* Huruf */
+  --font-head: "Marcellus", Georgia, serif;
+  --head-weight: 400;
+  --font-body: "Jost", system-ui, sans-serif;
+  --h1-size: clamp(2.1rem, 5.5vw, 3.4rem);
+  --h2-size: clamp(1.6rem, 3.6vw, 2.3rem);
+  --h3-size: 1.2rem;
+  --logo-size: 1.3rem;
+  --logo-spacing: .08em;
+
+  /* Bentuk dan tata letak */
+  --arch-radius: 120px 22px 120px 22px;   /* bentuk daun */
+  --hero-cols: .9fr 1.1fr;
+  --hero-art-order: -1;                   /* gambar di kiri */
+
+  /* Warna utama */
+  --bg: #f5f8f5;
+  --card: #ffffff;
+  --ink: #2f3d36;
+  --mute: #66766c;
+  --line: #dfe8e1;
+  --accent: #8c6a2f;
+  --btn: #3f5d4d;
+  --btn-text: #ffffff;
+
+  /* Warna pastel pendukung */
+  --rose: #e9efe3;
+  --sage: #d3e2d6;
+  --lav: #dce8ee;
+  --sky: #e6eee8;
+  --peach: #efe6d6;
+
+  /* Warna latar ilustrasi produk */
+  --tone-rose-1: #efe3dc;  --tone-rose-2: #dfc6b8;
+  --tone-lilac-1: #dce8ee; --tone-lilac-2: #c3d6e0;
+  --tone-sky-1: #dce8ee;   --tone-sky-2: #b8d0dc;
+  --tone-sage-1: #d3e2d6;  --tone-sage-2: #b2cdb8;
+  --tone-peach-1: #efe6d6; --tone-peach-2: #dcc9a8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b2420; --card: #243029; --ink: #eaf2ec; --mute: #a9b9ae; --line: #34443a;
+    --accent: #d9bc7e; --btn: #b9d6c3; --btn-text: #17231c;
+    --rose: #2d3b33; --sage: #2c3d33; --lav: #27363f; --sky: #22302a; --peach: #3a3427;
+  }
+}
